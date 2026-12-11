@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.M11AtmosSimple" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#E5A94C</item>
+        <item name="colorPrimaryDark">#111215</item>
+        <item name="colorAccent">#E5A94C</item>
+    </style>
+</resources>
